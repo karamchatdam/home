@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#f7f8f5" />
-    <meta name="description" content="Explore Karamchat Dam near Sasaram, Bihar by houseboat or boat. Contact the team by phone or WhatsApp." />
-    <title>Boating at Karamchat Dam · Near Sasaram, Bihar</title>
+    <meta name="description" content="Explore Karamchat Dam near Sasaram, Bihar by houseboat or boat. Contact the team by phone or WhatsApp." data-attribute="content" data-hi="बिहार में सासाराम के पास करमचट बाँध पर हाउसबोट और नौका विहार का आनंद लें। बुकिंग के लिए फ़ोन या व्हाट्सऐप पर संपर्क करें।" />
+    <title data-hi="करमचट बाँध पर नौका विहार · सासाराम के पास, बिहार">Boating at Karamchat Dam · Near Sasaram, Bihar</title>
     <style>
       :root {
         color-scheme: light;
@@ -59,7 +59,22 @@
         color: var(--green);
       }
       .brand-mark svg { width: 19px; height: 19px; }
-      .location { color: var(--muted); font-size: 12px; letter-spacing: .01em; }
+      .brand-copy { display: grid; gap: 2px; }
+      .location { color: var(--muted); font-size: 12px; font-weight: 400; letter-spacing: .01em; }
+      .language-toggle {
+        min-height: 44px;
+        padding: 6px 17px;
+        margin-left: 12px;
+        border: 1px solid #b9cbc1;
+        border-radius: 24px;
+        background: var(--white);
+        color: var(--green-dark);
+        font: 600 15px/1.5 var(--sans);
+        cursor: pointer;
+      }
+      .language-toggle:hover { background: var(--mist); }
+      .language-toggle:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+      html[lang="hi"] :is(h1, h2, h3, .brand) { letter-spacing: normal; line-height: 1.4; }
 
       main { padding-bottom: 76px; }
       .intro {
@@ -146,7 +161,10 @@
       }
       .service-contact::after { content: ""; position: absolute; inset: 0; border-radius: 13px; }
       .service-contact:focus-visible::after { outline: 3px solid var(--green); outline-offset: 3px; }
-      .service-contact span { font-size: 20px; line-height: 1; }
+      .service-contact { gap: 12px; text-align: start; line-height: 1.5; }
+      .booking-icons, .contact-label { display: inline-flex; align-items: center; gap: 8px; }
+      .booking-icons { flex-shrink: 0; }
+      .contact-icon { width: 20px; height: 20px; flex: none; }
       @media (hover: hover) {
         .card:hover { border-color: var(--green); }
       }
@@ -222,7 +240,7 @@
       @media (max-width: 640px) {
         .shell { width: min(100% - 34px, 500px); }
         .topbar { min-height: 70px; }
-        .location { max-width: 135px; text-align: right; line-height: 1.5; }
+        .location { line-height: 1.5; }
         .intro { padding: 35px 0; }
         .intro-copy { margin-top: 14px; }
         .services-heading { align-items: start; flex-direction: column; gap: 8px; }
@@ -242,8 +260,19 @@
     </style>
   </head>
   <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="icon-call" viewBox="0 0 24 24">
+          <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6.5 3h2l1.7 4.4-2 2a14.1 14.1 0 0 0 6.4 6.4l2-2 4.4 1.7v2c0 1.9-1.4 3.4-3.3 3.2A17.5 17.5 0 0 1 3.3 6.3C3.1 4.4 4.6 3 6.5 3Z"/>
+        </symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+          <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M21.5 11.8a9.5 9.5 0 0 1-14 8.4L2 21.7l1.5-5.4a9.5 9.5 0 1 1 18-4.5Z"/>
+          <path fill="currentColor" d="M8.2 6.6c-.5 0-1.5.9-1.5 2.4 0 1.5 1.2 3.3 2.9 5 1.6 1.6 3.9 3 5.8 3 .9 0 2.1-.7 2.2-2.1 0-.3-.1-.4-.4-.6l-2.3-1.1c-.3-.1-.5-.1-.7.2l-.8 1c-.1.2-.3.2-.6.1-1.6-.7-3-1.9-3.8-3.4-.2-.3-.1-.5.1-.7l.7-.9c.1-.2.1-.4 0-.7l-.9-2c-.1-.2-.2-.3-.7-.3Z"/>
+        </symbol>
+      </defs>
+    </svg>
     <header class="topbar shell">
-      <a class="brand" href="#top" aria-label="Karamchat Dam home">
+      <a class="brand" href="#top" aria-label="Karamchat Dam home" data-attribute="aria-label" data-hi="करमचट बाँध का मुख्य पृष्ठ">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 9c2.1 0 2.1-1.6 4.2-1.6S9.3 9 11.4 9s2.1-1.6 4.2-1.6S17.7 9 19.8 9 21.9 7.4 24 7.4" transform="translate(-1.5 0)" />
@@ -251,25 +280,28 @@
             <path d="M5 18h14" />
           </svg>
         </span>
-        <span>Karamchat Dam</span>
+        <span class="brand-copy">
+          <span data-hi="करमचट बाँध">Karamchat Dam</span>
+          <span class="location" data-hi="सासाराम के पास, बिहार">Near Sasaram, Bihar</span>
+        </span>
       </a>
-      <span class="location">Near Sasaram, Bihar</span>
+      <button class="language-toggle" id="language-toggle" type="button" lang="hi" aria-label="हिंदी में देखें">हिंदी</button>
     </header>
 
     <main id="top" class="shell">
       <section class="intro" aria-labelledby="page-title">
-        <h1 id="page-title">Boating at Karamchat Dam</h1>
-        <p class="intro-copy">Head out onto the Durgavati Reservoir, where small islands dot the water and the Kaimur hills line the shore.</p>
+        <h1 id="page-title" data-hi="करमचट बाँध पर नौका विहार">Boating at Karamchat Dam</h1>
+        <p class="intro-copy" data-hi="दुर्गावती जलाशय की सैर करें। पानी के बीच छोटे-छोटे टापू और किनारे पर कैमूर की पहाड़ियाँ आपका स्वागत करती हैं।">Head out onto the Durgavati Reservoir, where small islands dot the water and the Kaimur hills line the shore.</p>
       </section>
 
       <section aria-labelledby="services-title">
         <div class="services-heading">
-          <h2 id="services-title">Our services</h2>
+          <h2 id="services-title" data-hi="हमारी सेवाएँ">Our Services</h2>
         </div>
 
         <div class="cards">
           <article class="card">
-            <img class="card-photo" src="assets/durgavati-reservoir.jpg" width="1338" height="720" alt="Small green islands in the Durgavati Reservoir, surrounded by wooded hills." />
+            <img class="card-photo" src="assets/durgavati-reservoir.jpg" width="1338" height="720" alt="Small green islands in the Durgavati Reservoir, surrounded by wooded hills." data-attribute="alt" data-hi="दुर्गावती जलाशय में छोटे हरे टापू और चारों ओर पेड़ों से ढकी पहाड़ियाँ।" />
             <div class="card-top">
               <span class="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -277,14 +309,20 @@
                   <path d="M7 15.5V9h10v6.5M9 9V6h6v3M12 4v2M3 21c1.2 0 1.2-.8 2.4-.8s1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8 1.2-.8 2.4-.8" />
                 </svg>
               </span>
-              <h3>Houseboat</h3>
+              <h3 id="houseboat-title" data-hi="हाउसबोट">Houseboat</h3>
             </div>
-            <p class="card-copy">Settle in on deck and watch the shoreline drift by.</p>
-            <button class="service-contact" type="button" data-service="Houseboat" aria-label="Call or WhatsApp Houseboat" aria-haspopup="dialog" aria-controls="contact-panel">Call or WhatsApp <span aria-hidden="true">→</span></button>
+            <p class="card-copy" data-hi="हाउसबोट के डेक पर बैठकर किनारे का नज़ारा देखें।">Settle in on deck and watch the shoreline drift by.</p>
+            <button class="service-contact" type="button" aria-labelledby="houseboat-booking houseboat-title" aria-haspopup="dialog" aria-controls="contact-panel">
+              <span id="houseboat-booking" data-hi="बुकिंग के लिए कॉल या व्हाट्सऐप करें">Call or WhatsApp for Bookings</span>
+              <span class="booking-icons" aria-hidden="true">
+                <svg class="contact-icon" focusable="false"><use href="#icon-call"/></svg>
+                <svg class="contact-icon" focusable="false"><use href="#icon-whatsapp"/></svg>
+              </span>
+            </button>
           </article>
 
           <article class="card">
-            <img class="card-photo" src="assets/karamchat-embankment.jpg" width="1346" height="720" alt="The Karamchat Dam embankment running beside the reservoir toward a rocky hill." />
+            <img class="card-photo" src="assets/karamchat-embankment.jpg" width="1346" height="720" alt="The Karamchat Dam embankment running beside the reservoir toward a rocky hill." data-attribute="alt" data-hi="जलाशय के किनारे चट्टानी पहाड़ी की ओर जाता करमचट बाँध का तटबंध।" />
             <div class="card-top">
               <span class="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -292,10 +330,16 @@
                   <path d="M12 4v11.5M12 5l6 8h-6M5 21c1.2 0 1.2-.8 2.4-.8s1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8" />
                 </svg>
               </span>
-              <h3>Boating</h3>
+              <h3 id="boating-title" data-hi="नौका विहार">Boating</h3>
             </div>
-            <p class="card-copy">Take a scenic boat ride across the reservoir.</p>
-            <button class="service-contact" type="button" data-service="Boating" aria-label="Call or WhatsApp Boating" aria-haspopup="dialog" aria-controls="contact-panel">Call or WhatsApp <span aria-hidden="true">→</span></button>
+            <p class="card-copy" data-hi="नाव से जलाशय की सैर करें और आसपास की पहाड़ियों के नज़ारे देखें।">Take a scenic boat ride across the reservoir.</p>
+            <button class="service-contact" type="button" aria-labelledby="boating-booking boating-title" aria-haspopup="dialog" aria-controls="contact-panel">
+              <span id="boating-booking" data-hi="बुकिंग के लिए कॉल या व्हाट्सऐप करें">Call or WhatsApp for Bookings</span>
+              <span class="booking-icons" aria-hidden="true">
+                <svg class="contact-icon" focusable="false"><use href="#icon-call"/></svg>
+                <svg class="contact-icon" focusable="false"><use href="#icon-whatsapp"/></svg>
+              </span>
+            </button>
           </article>
         </div>
       </section>
@@ -303,11 +347,11 @@
     </main>
 
     <footer class="shell">
-      <span class="footer-name">Karamchat Dam · Bihar</span>
-      <p class="photo-credit">Photos by Binay babu ·
-        <a href="https://commons.wikimedia.org/wiki/File:Durgavati_reservoir.jpg">Reservoir</a> &amp;
-        <a href="https://commons.wikimedia.org/wiki/File:Durgavati_dam.jpg">Dam</a> ·
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> · Cropped to fit
+      <span class="footer-name" data-hi="करमचट बाँध · बिहार">Karamchat Dam · Bihar</span>
+      <p class="photo-credit"><span data-hi="तस्वीरें: Binay babu">Photos by Binay babu</span> ·
+        <a href="https://commons.wikimedia.org/wiki/File:Durgavati_reservoir.jpg" data-hi="जलाशय">Reservoir</a> <span data-hi="और">&amp;</span>
+        <a href="https://commons.wikimedia.org/wiki/File:Durgavati_dam.jpg" data-hi="बाँध">Dam</a> ·
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> · <span data-hi="तस्वीरें आकार के अनुसार काटी गई हैं">Cropped to fit</span>
       </p>
     </footer>
 
@@ -315,25 +359,77 @@
       <div class="panel-heading">
         <h2 id="contact-title"></h2>
         <form method="dialog">
-          <button class="panel-close" aria-label="Close contact details" autofocus>×</button>
+          <button class="panel-close" aria-label="Close contact details" data-attribute="aria-label" data-hi="संपर्क विवरण बंद करें" autofocus>×</button>
         </form>
       </div>
-      <p class="contact-note" id="contact-note">For an instant connection, open WhatsApp and tap the call icon in the chat.</p>
+      <p class="contact-note" id="contact-note" data-hi="तुरंत बात करने के लिए व्हाट्सऐप खोलें और चैट में कॉल का निशान दबाएँ।">For an instant connection, open WhatsApp and tap the call icon in the chat.</p>
       <div class="contact-actions">
         <a class="whatsapp" href="https://wa.me/919939347518" target="_blank" rel="noopener noreferrer">
-          Open WhatsApp <span class="number">+91 9939347518</span>
+          <span class="contact-label">
+            <svg class="contact-icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"/></svg>
+            <span data-hi="व्हाट्सऐप खोलें">Open WhatsApp</span>
+          </span>
+          <span class="number" lang="en" translate="no">+91 9939347518</span>
         </a>
-        <a href="tel:+919471281384">Call <span class="number">+91 9471281384</span></a>
-        <a href="tel:+919709333000">Call <span class="number">+91 9709333000</span></a>
+        <a href="tel:+919471281384">
+          <span class="contact-label">
+            <svg class="contact-icon" aria-hidden="true" focusable="false"><use href="#icon-call"/></svg>
+            <span data-hi="कॉल करें">Call</span>
+          </span>
+          <span class="number" lang="en" translate="no">+91 9471281384</span>
+        </a>
+        <a href="tel:+919709333000">
+          <span class="contact-label">
+            <svg class="contact-icon" aria-hidden="true" focusable="false"><use href="#icon-call"/></svg>
+            <span data-hi="कॉल करें">Call</span>
+          </span>
+          <span class="number" lang="en" translate="no">+91 9709333000</span>
+        </a>
       </div>
     </dialog>
 
     <script>
+      const languageToggle = document.getElementById("language-toggle");
+      const languageKey = "karamchat.language";
+      const translations = Array.from(document.querySelectorAll("[data-hi]"), element => {
+        const attribute = element.dataset.attribute;
+        const english = attribute ? element.getAttribute(attribute) : element.textContent;
+        return { element, attribute, english, hindi: element.dataset.hi };
+      });
+
+      function setLanguage(language) {
+        const inHindi = language === "hi";
+        document.documentElement.lang = language;
+        for (const { element, attribute, english, hindi } of translations) {
+          const text = inHindi ? hindi : english;
+          if (attribute) element.setAttribute(attribute, text);
+          else element.textContent = text;
+        }
+        languageToggle.lang = inHindi ? "en" : "hi";
+        languageToggle.textContent = inHindi ? "English" : "हिंदी";
+        languageToggle.setAttribute("aria-label", inHindi ? "View in English" : "हिंदी में देखें");
+      }
+
+      try {
+        if (localStorage.getItem(languageKey) === "hi") setLanguage("hi");
+      } catch {
+        // Storage may be unavailable when the page is opened as a local file.
+      }
+      languageToggle.addEventListener("click", () => {
+        const nextLanguage = document.documentElement.lang === "en" ? "hi" : "en";
+        setLanguage(nextLanguage);
+        try {
+          localStorage.setItem(languageKey, nextLanguage);
+        } catch {
+          // The selected language still applies for this visit.
+        }
+      });
+
       const contactPanel = document.getElementById("contact-panel");
 
       for (const button of document.querySelectorAll(".service-contact")) {
         button.addEventListener("click", () => {
-          document.getElementById("contact-title").textContent = button.dataset.service;
+          document.getElementById("contact-title").textContent = button.closest(".card").querySelector("h3").textContent;
           contactPanel.showModal();
         });
       }
