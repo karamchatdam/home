@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f8f5" />
+    <meta name="description" content="Explore Karamchat Dam near Sasaram, Bihar by houseboat or boat. Contact the team by phone or WhatsApp." />
+    <title>Boating at Karamchat Dam · Near Sasaram, Bihar</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #173332;
+        --muted: #687774;
+        --line: #dce4df;
+        --paper: #f7f8f5;
+        --white: #fff;
+        --green: #315f52;
+        --green-dark: #244b41;
+        --mist: #e7efea;
+        --serif: Georgia, "Times New Roman", serif;
+        --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; }
+      .shell { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+
+      .topbar {
+        min-height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 650;
+        letter-spacing: -.02em;
+      }
+      .brand-mark {
+        display: grid;
+        width: 34px;
+        height: 34px;
+        place-items: center;
+        border: 1px solid #b9cbc1;
+        border-radius: 50%;
+        color: var(--green);
+      }
+      .brand-mark svg { width: 19px; height: 19px; }
+      .location { color: var(--muted); font-size: 12px; letter-spacing: .01em; }
+
+      main { padding-bottom: 76px; }
+      .intro {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 58px 0 40px;
+        text-align: center;
+      }
+      h1 {
+        margin: 0;
+        font-family: var(--serif);
+        font-size: clamp(36px, 5.4vw, 68px);
+        text-wrap: balance;
+        font-weight: 400;
+        letter-spacing: -.055em;
+        line-height: 1.04;
+      }
+      .intro-copy {
+        max-width: 495px;
+        margin: 23px auto 0;
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.75;
+      }
+
+      .services-heading {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 18px;
+      }
+      h2 {
+        margin: 0;
+        font-family: var(--serif);
+        font-size: 30px;
+        font-weight: 400;
+        letter-spacing: -.035em;
+      }
+      .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      .card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        padding: 12px 12px 20px;
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        background: var(--white);
+      }
+      .card-photo {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2.35;
+        object-fit: cover;
+        object-position: center top;
+        border-radius: 7px;
+        background: var(--mist);
+      }
+      .card-top { display: flex; align-items: center; gap: 12px; margin: 18px 10px 8px; }
+      .service-icon {
+        display: grid;
+        width: 43px;
+        height: 43px;
+        place-items: center;
+        border-radius: 11px;
+        background: var(--mist);
+        color: var(--green);
+      }
+      .service-icon svg { width: 23px; height: 23px; }
+      h3 { margin: 0; font-size: 21px; font-weight: 620; letter-spacing: -.025em; }
+      .card-copy { margin: 0 10px 16px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+      .service-contact {
+        margin: auto 10px 0;
+        padding: 5px 0 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border: 0;
+        background: transparent;
+        color: var(--green);
+        font: 650 15px var(--sans);
+        cursor: pointer;
+      }
+      .service-contact::after { content: ""; position: absolute; inset: 0; border-radius: 13px; }
+      .service-contact:focus-visible::after { outline: 3px solid var(--green); outline-offset: 3px; }
+      .service-contact span { font-size: 20px; line-height: 1; }
+      @media (hover: hover) {
+        .card:hover { border-color: var(--green); }
+      }
+      .card:active { background: #f5f9f6; }
+
+      .contact-panel {
+        position: fixed;
+        inset: auto 0 0;
+        width: 100%;
+        max-width: none;
+        max-height: 90dvh;
+        margin: 0;
+        padding: 18px 20px max(24px, env(safe-area-inset-bottom));
+        border: 1px solid var(--line);
+        border-radius: 20px 20px 0 0;
+        background: var(--white);
+        color: var(--ink);
+        box-shadow: 0 12px 60px #17333226;
+      }
+      .contact-panel::backdrop { background: rgb(14 36 31 / 45%); }
+      body:has(.contact-panel[open]) { overflow: hidden; }
+      .panel-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+      .panel-heading h2 { font-size: 28px; }
+      .panel-close {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        border: 0;
+        border-radius: 50%;
+        background: var(--paper);
+        color: var(--ink);
+        font-size: 24px;
+        cursor: pointer;
+      }
+      .contact-note { margin: 12px 0 16px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+      .contact-actions { display: grid; gap: 10px; }
+      .contact-actions a {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 4px 12px;
+        min-height: 52px;
+        padding: 12px 16px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        color: var(--green-dark);
+        font-size: 16px;
+        font-weight: 650;
+        text-decoration: none;
+      }
+      .contact-actions .whatsapp { background: var(--green); color: var(--white); }
+      .contact-actions .number { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 500; }
+      :is(.contact-actions a, .panel-close):focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+      @media (min-width: 641px) {
+        .contact-panel { inset: 0; width: min(420px, 90vw); height: fit-content; margin: auto; padding: 24px; border-radius: 16px; }
+      }
+
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 20px 0 25px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 11px;
+      }
+      .footer-name { color: var(--ink); font-weight: 650; }
+      .photo-credit { margin: 0; line-height: 1.8; font-size: 12px; }
+      .photo-credit a { text-underline-offset: .2em; }
+
+      @media (max-width: 640px) {
+        .shell { width: min(100% - 34px, 500px); }
+        .topbar { min-height: 70px; }
+        .location { max-width: 135px; text-align: right; line-height: 1.5; }
+        .intro { padding: 35px 0; }
+        .intro-copy { margin-top: 14px; }
+        .services-heading { align-items: start; flex-direction: column; gap: 8px; }
+        h2 { font-size: 27px; }
+        .cards { grid-template-columns: 1fr; gap: 12px; }
+        .card { padding: 8px 8px 16px; }
+        .card-photo { aspect-ratio: 2.7; }
+        .card-top { margin-top: 12px; }
+        .service-icon { width: 34px; height: 34px; }
+        main { padding-bottom: 36px; }
+        footer { align-items: start; flex-direction: column; gap: 8px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { transition-duration: .01ms !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar shell">
+      <a class="brand" href="#top" aria-label="Karamchat Dam home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9c2.1 0 2.1-1.6 4.2-1.6S9.3 9 11.4 9s2.1-1.6 4.2-1.6S17.7 9 19.8 9 21.9 7.4 24 7.4" transform="translate(-1.5 0)" />
+            <path d="M3 14c2.1 0 2.1-1.6 4.2-1.6s2.1 1.6 4.2 1.6 2.1-1.6 4.2-1.6 2.1 1.6 4.2 1.6" />
+            <path d="M5 18h14" />
+          </svg>
+        </span>
+        <span>Karamchat Dam</span>
+      </a>
+      <span class="location">Near Sasaram, Bihar</span>
+    </header>
+
+    <main id="top" class="shell">
+      <section class="intro" aria-labelledby="page-title">
+        <h1 id="page-title">Boating at Karamchat Dam</h1>
+        <p class="intro-copy">Head out onto the Durgavati Reservoir, where small islands dot the water and the Kaimur hills line the shore.</p>
+      </section>
+
+      <section aria-labelledby="services-title">
+        <div class="services-heading">
+          <h2 id="services-title">Our services</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <img class="card-photo" src="assets/durgavati-reservoir.jpg" width="1338" height="720" alt="Small green islands in the Durgavati Reservoir, surrounded by wooded hills." />
+            <div class="card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 15.5h16l-2 4H6l-2-4Z" />
+                  <path d="M7 15.5V9h10v6.5M9 9V6h6v3M12 4v2M3 21c1.2 0 1.2-.8 2.4-.8s1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8 1.2-.8 2.4-.8" />
+                </svg>
+              </span>
+              <h3>Houseboat</h3>
+            </div>
+            <p class="card-copy">Settle in on deck and watch the shoreline drift by.</p>
+            <button class="service-contact" type="button" data-service="Houseboat" aria-label="Call or WhatsApp Houseboat" aria-haspopup="dialog" aria-controls="contact-panel">Call or WhatsApp <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="card">
+            <img class="card-photo" src="assets/karamchat-embankment.jpg" width="1346" height="720" alt="The Karamchat Dam embankment running beside the reservoir toward a rocky hill." />
+            <div class="card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 15.5h18l-2.5 4H5.5l-2.5-4Z" />
+                  <path d="M12 4v11.5M12 5l6 8h-6M5 21c1.2 0 1.2-.8 2.4-.8s1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8 1.2-.8 2.4-.8 1.2.8 2.4.8" />
+                </svg>
+              </span>
+              <h3>Boating</h3>
+            </div>
+            <p class="card-copy">Take a scenic boat ride across the reservoir.</p>
+            <button class="service-contact" type="button" data-service="Boating" aria-label="Call or WhatsApp Boating" aria-haspopup="dialog" aria-controls="contact-panel">Call or WhatsApp <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="shell">
+      <span class="footer-name">Karamchat Dam · Bihar</span>
+      <p class="photo-credit">Photos by Binay babu ·
+        <a href="https://commons.wikimedia.org/wiki/File:Durgavati_reservoir.jpg">Reservoir</a> &amp;
+        <a href="https://commons.wikimedia.org/wiki/File:Durgavati_dam.jpg">Dam</a> ·
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> · Cropped to fit
+      </p>
+    </footer>
+
+    <dialog class="contact-panel" id="contact-panel" aria-labelledby="contact-title" aria-describedby="contact-note">
+      <div class="panel-heading">
+        <h2 id="contact-title"></h2>
+        <form method="dialog">
+          <button class="panel-close" aria-label="Close contact details" autofocus>×</button>
+        </form>
+      </div>
+      <p class="contact-note" id="contact-note">For an instant connection, open WhatsApp and tap the call icon in the chat.</p>
+      <div class="contact-actions">
+        <a class="whatsapp" href="https://wa.me/919939347518" target="_blank" rel="noopener noreferrer">
+          Open WhatsApp <span class="number">+91 9939347518</span>
+        </a>
+        <a href="tel:+919471281384">Call <span class="number">+91 9471281384</span></a>
+        <a href="tel:+919709333000">Call <span class="number">+91 9709333000</span></a>
+      </div>
+    </dialog>
+
+    <script>
+      const contactPanel = document.getElementById("contact-panel");
+
+      for (const button of document.querySelectorAll(".service-contact")) {
+        button.addEventListener("click", () => {
+          document.getElementById("contact-title").textContent = button.dataset.service;
+          contactPanel.showModal();
+        });
+      }
+
+      contactPanel.addEventListener("click", (event) => {
+        if (event.target !== contactPanel) return;
+        const bounds = contactPanel.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom) {
+          contactPanel.close();
+        }
+      });
+    </script>
+  </body>
+</html>
